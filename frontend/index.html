@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Interview</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <div class="container">
+    <h1>InterviewIQ</h1>
+
+    <div id="questionBox">Click start to begin</div>
+
+    <div class="controls">
+      <button id="startBtn" class="start">Start Interview</button>
+      <button id="recordBtn" class="record" disabled>Record Answer</button>
+      <button id="submitBtn" class="submit" disabled>Submit Answer</button>
+    </div>
+
+    <video id="video" width="640" height="480" autoplay muted></video>
+
+    <div id="analysis"></div>
+  </div>
+
+  <div id="finalReport" class="hidden">
+    <h2>📊 Interview Report</h2>
+
+    <div class="score">
+      <span id="overallScore"></span>
+    </div>
+
+    <div class="box">
+      <h3>✅ Strengths</h3>
+      <p id="strengths"></p>
+    </div>
+
+    <div class="box">
+      <h3>⚠️ Improvements</h3>
+      <p id="improvements"></p>
+    </div>
+
+    <div class="box">
+      <h3>📝 Question-wise Performance</h3>
+      <ul id="answersList"></ul>
+    </div>
+  </div>
+
+  <script src="./script.js"></script>
+</body>
+</html>
